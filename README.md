@@ -35,14 +35,14 @@ This is a **skills system for Claude Code**. Copy one folder into your project, 
 
 ### New Project
 
-1. **Copy the `.claude` folder** into your project root
+1. **Copy `AGENTS.md` and the `.agents` folder** into your project root, then link the skills: `scripts/link-skills.sh /path/to/your-project`
 2. **Start Claude Code** and say: *"Help me set up my project"*
 3. **Answer a few questions** about what you're building
 4. **Start building** - just describe what you want
 
 ### Existing Project
 
-1. **Copy the `.claude` folder** into your project root
+1. **Copy `AGENTS.md` and the `.agents` folder** into your project root, then link the skills: `scripts/link-skills.sh /path/to/your-project`
 2. **Start Claude Code** and say: *"Help me set up my project"*
 3. **Claude scans your codebase**, detects your tech stack, and generates documentation
 4. **Confirm the findings** and start building
@@ -84,19 +84,19 @@ Skills are knowledge files that Claude reads when relevant. You don't invoke the
 ### Folder Structure
 
 ```
-.claude/
-├── CLAUDE.md              # Instructions Claude follows
-├── README.md              # This file
+AGENTS.md                  # Canonical instructions all AI agents follow
+.agents/
 ├── project/               # Project-specific (don't copy to other projects)
 │   ├── projectbrief.md    # Your app description
 │   ├── tasks.md           # Task list and progress
 │   ├── changelog.md       # Session history
 │   └── .setup-complete    # Setup marker
-├── skills/                # Reusable - copy to other projects
+├── skills/                # Reusable - symlinked or copied to other projects
 ├── templates/             # Reusable - copy to other projects
 ├── commands/              # Reusable - copy to other projects
-├── settings.json
 └── version.json
+.claude/                   # Optional Claude Code compatibility
+└── CLAUDE.md              # Pointer (@../AGENTS.md) so Claude Code loads AGENTS.md
 ```
 
 ### Core Files
