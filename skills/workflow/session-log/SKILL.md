@@ -32,7 +32,7 @@ Also check:
 
 ### Step 1.5: Capture Dev Context
 
-For any feature still in progress, create or update `.claude/dev-context.md`:
+For any feature still in progress, create or update `.agents/project/dev-context.md`:
 
 **What to capture:**
 - Current state of the feature (what works, what doesn't)

@@ -56,22 +56,14 @@ Thumbs.db
 *.sqlite
 *.sqlite3
 
-# User-specific project files (these are generated during setup)
-.claude/projectbrief.md
-.claude/tasks.md
-docs/prd.md
-
 # Backups created by update system
-.claude/.backup-*/
-
-# Machine-specific settings (permissions, local config)
-.claude/settings.local.json
+.agents/.backup-*/
 
 # Publishing guide (personal reference, not for users)
 PUBLISHING.md
 
 # Maintainer guide (internal SkillKit maintenance, not for users)
-.claude/MAINTAINER_GUIDE.md
+.agents/MAINTAINER_GUIDE.md
 
 # Misc
 .mcp.json

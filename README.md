@@ -95,8 +95,6 @@ AGENTS.md                  # Canonical instructions all AI agents follow
 ├── templates/             # Reusable - copy to other projects
 ├── commands/              # Reusable - copy to other projects
 └── version.json
-.claude/                   # Optional Claude Code compatibility
-└── CLAUDE.md              # Pointer (@../AGENTS.md) so Claude Code loads AGENTS.md
 ```
 
 ### Core Files
@@ -416,10 +414,10 @@ Claude packages the approach into a reusable skill. Next time you need the same 
 ## FAQ
 
 **How do I start?**
-Copy `.claude` to your project, open Claude Code, say "help me set up my project."
+Copy `.agents` and `AGENTS.md` to your project, open your coding agent, say "help me set up my project."
 
 **Does this change my code?**
-The skills system only adds files in `.claude`. Your app code changes as you request features.
+The skills system only adds files in `.agents` and `AGENTS.md`. Your app code changes as you request features.
 
 **Can I use this with an existing project?**
 Yes. Claude scans your codebase and auto-generates the projectbrief.
@@ -667,4 +665,4 @@ The `project-setup` skill automatically recommends this stack and detects your p
 
 ---
 
-**Ready to start?** Copy `.claude` to your project and say "help me set up."
+**Ready to start?** Copy `.agents` and `AGENTS.md` to your project and say "help me set up."

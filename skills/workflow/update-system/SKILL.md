@@ -151,7 +151,6 @@ cp -r /tmp/skillkit-update/skills .agents/skills
 cp -r /tmp/skillkit-update/.agents/templates .agents/templates
 cp -r /tmp/skillkit-update/.agents/commands .agents/commands
 cp /tmp/skillkit-update/AGENTS.md AGENTS.md
-printf '@../AGENTS.md\n' > .claude/CLAUDE.md
 cp /tmp/skillkit-update/.agents/version.json .agents/version.json
 ```
 
@@ -246,8 +245,7 @@ These files are NEVER modified during updates:
 - `.agents/project/changelog.md` - User's session history
 - `.agents/project/dev-context.md` - User's architectural decisions
 - `.agents/project/.setup-complete` - User's setup marker
-- `.claude/settings.json` - User's IDE settings
-- `.claude/settings.local.json` - User's local settings
+- `.env` - User's local secrets and CLI credentials (gitignored)
 - `.agents/MAINTAINER_GUIDE.md` - SkillKit repo only (gitignored)
 - Any custom files user added
 
@@ -255,7 +253,6 @@ These files are NEVER modified during updates:
 
 These files are replaced during updates:
 - `AGENTS.md` - Main instructions (canonical for all AI tools)
-- `.claude/CLAUDE.md` - Pointer (`@../AGENTS.md`) so Claude Code loads `AGENTS.md`
 - `.agents/version.json` - Version tracking
 - `.agents/skills/**/*` - All skills
 - `.agents/templates/**/*` - All templates
@@ -310,7 +307,7 @@ Run `skillkit restore` to rollback to the backup.
 
 1. Cannot rollback automatically
 2. Download the desired version manually from GitHub
-3. Copy `AGENTS.md`, `.agents/skills/`, `.agents/templates/`, `.agents/commands/`, and `.agents/version.json` from the download (and ensure `.claude/CLAUDE.md` contains `@../AGENTS.md`)
+3. Copy `AGENTS.md`, `.agents/skills/`, `.agents/templates/`, `.agents/commands/`, and `.agents/version.json` from the download
 
 ### GitHub API Rate Limit
 
